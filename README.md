@@ -1,6 +1,8 @@
 # <span id="前言">利用[Hugo](https://gohugo.io/)生成静态网页教程</span>
 
-![Jobs倾情奉献](https://picsum.photos/1500/400 "Jobs出品，必属精品")
+![Generator Hugo](https://img.shields.io/badge/generator-Hugo-0369a1) ![Type Blog](https://img.shields.io/badge/type-Blog-475569)
+
+![Jobs出品，必属精品](https://picsum.photos/1500/400)
 
 <!-- jobs-toc:start -->
 <!-- jobs-toc:source {"v":2,"token":"[toc]"} -->
@@ -19,6 +21,7 @@
 
 </details>
 <!-- jobs-toc:end -->
+
 [Hugo中文文档](https://www.gohugo.org/)
 
  ## <span id="jobs-toc-heading-1" data-jobs-toc="v2">一、核心特点</span><!-- jobs-toc:heading-end -->
