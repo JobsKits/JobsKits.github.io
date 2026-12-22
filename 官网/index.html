@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090f21">
+  <title>JobsKits · 开源项目集</title>
+  <meta name="description" content="在 JobsKits 探索 JobsProds 的产品与组件、JobsBaseConfig 跨端基础工程、JobsGenesis 开发工具和 JobsDocs 技术笔记。">
+  <link rel="icon" href="./Logo.svg">
+  <link rel="stylesheet" href="./Style.css">
+  <script src="./Catalog.js" defer></script>
+  <script src="./Languages.js" defer></script>
+  <script src="./Home.js" defer></script>
+  <script src="./Vendor/three.js" defer></script>
+  <script src="./Scene.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="outside" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  </svg>
+  <header>
+    <div class="bar wrap">
+      <a class="brand" href="#top"><img src="./Logo.svg" width="33" height="37" alt="">JobsKits</a>
+      <nav id="nav">
+        <a href="#top" data-i="home" aria-current="location">首页</a>
+        <a href="#featured" data-i="featured">精选项目</a>
+        <a href="#products" data-i="products">产品与组件</a>
+        <a href="#base" data-i="base">基础工程</a>
+        <a href="#tools" data-i="tools">开发工具</a>
+      </nav>
+      <div class="controls">
+        <button class="icon find" data-label="search" aria-haspopup="dialog"><svg><use href="#search"/></svg></button>
+        <button class="icon" id="language" data-label="language" aria-controls="languages" aria-expanded="false"><svg><use href="#world"/></svg></button>
+        <div class="menu" id="languages" hidden></div>
+        <button class="icon" id="theme" data-label="theme" aria-controls="themes" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M21 14.3A9.25 9.25 0 0 1 9.7 3 9.25 9.25 0 1 0 21 14.3Z"/></svg>
+        </button>
+        <div class="menu" id="themes" hidden></div>
+        <button class="icon open-nav" data-label="menu" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <canvas class="sky" aria-hidden="true"></canvas>
+      <div class="wrap intro">
+        <div class="copy">
+          <div class="greeting"><span aria-hidden="true">&gt;</span> Hello, World!</div>
+          <h1>JobsKits<span aria-hidden="true">_</span></h1>
+          <p data-i="lead">从跨端工程到独立产品，这里收录了我日常开发中打磨的开源项目、工具和技术笔记。</p>
+          <div class="actions">
+            <a class="primary" href="#featured"><span data-i="browse">浏览项目</span><svg><use href="#arrow"/></svg></a>
+            <a href="https://github.com/JobsKits" target="_blank" rel="noopener noreferrer"><img src="./Vendor/GitHub.svg" alt="" width="20" height="20">GitHub<svg><use href="#outside"/></svg></a>
+          </div>
+        </div>
+        <div class="island">
+          <img class="preview" src="./Island.png" width="800" height="640" alt="">
+          <canvas tabindex="0" data-label="scene"></canvas>
+          <div class="handle">
+            <svg viewBox="0 0 24 24"><path d="M4 8c-5 3-1 9 8 9s13-6 8-9M9 14l3 3-3 3M12 3v8"/></svg>
+            <span data-i="rotate">拖动旋转 · 点击物件探索</span>
+            <button class="reset icon" data-label="reset"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+            <output hidden></output>
+          </div>
+        </div>
+      </div>
+    </div>
+    <noscript>
+      <a href="https://github.com/JobsKits" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/JobsKits/JobsBaseConfig" target="_blank" rel="noopener">JobsBaseConfig</a>
+      <a href="https://github.com/JobsKits/JobsGenesis" target="_blank" rel="noopener">JobsGenesis</a>
+      <a href="https://jobskits.github.io/JobsDocs/" target="_blank" rel="noopener">JobsDocs</a>
+    </noscript>
+    <div class="wrap shelves">
+      <section id="featured">
+        <div class="heading">
+          <h2 data-i="featured">精选项目</h2>
+          <button class="finder find" aria-haspopup="dialog"><svg><use href="#search"/></svg><span data-i="search">搜索全部项目</span><kbd>/</kbd></button>
+        </div>
+        <div class="cards"></div>
+      </section>
+      <section id="products">
+        <h2 data-i="products">产品与组件</h2>
+        <div class="summary"><strong>JobsProds</strong><span data-i="suite">12 个独立产品与组件，涵盖通讯、远程协作、文字识别与语言学习。</span></div>
+        <div class="list"></div>
+        <details class="nested">
+          <summary data-i="learning">语言学习的三个桌面工具</summary>
+          <div class="list"></div>
+        </details>
+      </section>
+      <section id="base">
+        <h2 data-i="base">基础工程</h2>
+        <div class="summary"></div>
+        <div class="list"></div>
+      </section>
+      <section id="tools">
+        <h2 data-i="tools">开发工具</h2>
+        <div class="summary"></div>
+        <div class="shortcuts"></div>
+        <div class="list"></div>
+      </section>
+      <footer id="bottom">
+        <a class="brand" href="#top"><img src="./Logo.svg" width="26" height="30" alt="">JobsKits</a>
+        <a href="https://github.com/JobsKits/JobsKits.github.io" target="_blank" rel="noopener"><span data-i="source">本站源码</span> ↗</a>
+        <details id="storage">
+          <summary data-i="storage">数据库与版本</summary>
+          <div><p data-i="report"></p><a href="./Vendor/LICENSE" target="_blank" rel="noopener">Three.js 0.180.0 · MIT ↗</a></div>
+        </details>
+      </footer>
+    </div>
+  </main>
+  <aside>
+    <a class="icon" href="#top" data-label="up" hidden><svg><use href="#arrow"/></svg></a>
+    <a class="icon" href="#bottom" data-label="down" hidden><svg><use href="#arrow"/></svg></a>
+  </aside>
+  <dialog aria-labelledby="searchTitle">
+    <div class="query">
+      <svg><use href="#search"/></svg>
+      <label id="searchTitle" for="query" data-i="search"></label>
+      <input type="search" id="query" autocomplete="off" spellcheck="false" autofocus>
+      <output aria-live="polite"></output>
+      <button class="icon" data-label="close"><svg><use href="#close"/></svg></button>
+    </div>
+    <div class="results"></div>
+    <button class="empty" data-i="empty" hidden></button>
+  </dialog>
+</body>
+</html>
