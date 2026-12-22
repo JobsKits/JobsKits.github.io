@@ -327,17 +327,38 @@
     theme()
     renderCatalog()
     if(dialog.open)search()
+    measureBars()
     position()
   }
   const anchors=all('nav a')
+  const header=$('header')
+  const headings=all('section > :is(.heading,h2)')
+  const [up,down]=all('aside a')
+  // Search results and fragment links must clear both rows, including wrapped translations.
+  function measureBars() {
+    root.style.setProperty('--header-height',header.offsetHeight+'px')
+    for(const heading of headings) {
+      heading.parentElement.style.setProperty('--heading-height',heading.offsetHeight+'px')
+    }
+  }
   function position(){
-    const remaining=root.scrollHeight-innerHeight-scrollY
-    $('aside a:first-child').hidden=scrollY<2
-    $('aside a:last-child').hidden=remaining<2
-    const current=anchors.filter(a=>$(a.hash).getBoundingClientRect().top < innerHeight*.33).at(-1) || anchors[0]
+    const limit=root.scrollHeight-root.clientHeight
+    up.hidden=limit<=1 || scrollY<=1
+    down.hidden=limit<=1 || limit-scrollY<=1
+    const top=header.offsetHeight+24
+    const current=anchors.filter(a=>$(a.hash).getBoundingClientRect().top<=top).at(-1) || anchors[0]
     for(const a of anchors) {
       if(a===current) a.setAttribute('aria-current','location')
       else a.removeAttribute('aria-current')
+    }
+  }
+  for(const link of [up,down]) {
+    link.onclick=event=>{
+      event.preventDefault()
+      if(link.hidden)return
+      if(location.hash!==link.hash)history.pushState(null,'',link.hash)
+      window.scrollTo({top:link===up?0:root.scrollHeight,behavior:'instant'})
+      position()
     }
   }
   function reveal() {
@@ -362,6 +383,9 @@
   media.addEventListener('change',theme)
   window.addEventListener('languagechange',()=>{if(prefs.language==='auto')translate()})
   window.addEventListener('scroll',position,{passive:true})
+  const barObserver=new ResizeObserver(measureBars)
+  barObserver.observe(header)
+  for(const heading of headings)barObserver.observe(heading)
   new ResizeObserver(position).observe(document.body)
   window.addEventListener('resize',position)
 })()
