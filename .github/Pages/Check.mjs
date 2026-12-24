@@ -86,7 +86,15 @@ try {
     await page.keyboard.press('Control+k')
   }
   await page.keyboard.press('Escape')
-  for(const mode of [1,2,3,0]) await choose(page,'theme',mode)
+  await page.evaluate(()=>localStorage.setItem('JobsKits.theme','glass'))
+  await page.reload()
+  assert.equal(await page.evaluate(()=>localStorage.getItem('JobsKits.theme')),'auto')
+  assert.equal(await page.getAttribute('html','data-theme'),'auto')
+  assert.deepEqual(await page.locator('#themes button').allTextContents(),['跟随系统','白天','黑夜'])
+  for(const [index,mode] of [[1,'light'],[2,'dark'],[0,'auto']]) {
+    await choose(page,'theme',index)
+    assert.equal(await page.getAttribute('html','data-theme'),mode)
+  }
   await page.emulateMedia({colorScheme:'light'})
   await page.waitForSelector('html[data-light]')
   await choose(page,'theme',2)
@@ -97,6 +105,7 @@ try {
     await page.setViewportSize({width:w,height:840})
     for(let i=1;i<=10;i++){
       await choose(page,'language',i)
+      assert.equal(await page.locator('#themes button').count(),3)
       try {await validate(page)} catch(e) {console.error('viewport',w,'language',i);throw e}
     }
   }

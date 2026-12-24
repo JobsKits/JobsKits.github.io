@@ -1,7 +1,7 @@
 const languages = {
   zh: {
     home: '首页', featured: '精选项目', products: '产品与组件', base: '基础工程', tools: '开发工具',
-    language: '语言', theme: '主题', menu: '导航菜单', auto: '跟随系统', light: '白天', dark: '黑夜', glass: '液态玻璃',
+    language: '语言', theme: '主题', menu: '导航菜单', auto: '跟随系统', light: '白天', dark: '黑夜',
     intro: '开源项目集',
     lead: '从跨端工程到独立产品，这里收录了我日常开发中打磨的开源项目、工具和技术笔记。',
     browse: '浏览项目', rotate: '拖动旋转 · 点击物件探索', reset: '重置视角',
@@ -16,7 +16,7 @@ const languages = {
   },
   tw: {
     home: '首頁', featured: '精選專案', products: '產品與元件', base: '基礎專案', tools: '開發工具',
-    language: '語言', theme: '主題', menu: '導覽選單', auto: '跟隨系統', light: '白天', dark: '黑夜', glass: '液態玻璃',
+    language: '語言', theme: '主題', menu: '導覽選單', auto: '跟隨系統', light: '白天', dark: '黑夜',
     intro: '開放原始碼專案集',
     lead: '從跨平台專案到獨立產品，這裡收錄了我在日常開發中反覆改進的開源專案、工具和技術筆記。',
     browse: '瀏覽專案', rotate: '拖曳旋轉 · 點選物件探索', reset: '重設視角',
@@ -31,7 +31,7 @@ const languages = {
   },
   en: {
     home: 'Home', featured: 'Featured', products: 'Products & SDKs', base: 'Starters', tools: 'Dev tools',
-    language: 'Language', theme: 'Theme', menu: 'Navigation menu', auto: 'Use system settings', light: 'Light', dark: 'Dark', glass: 'Liquid Glass',
+    language: 'Language', theme: 'Theme', menu: 'Navigation menu', auto: 'Use system settings', light: 'Light', dark: 'Dark',
     intro: 'Open source projects',
     lead: 'From cross-platform starters to standalone apps, these are the open source projects, tools and technical notes I refine as I work.',
     browse: 'Browse projects', rotate: 'Drag to rotate · Click to explore', reset: 'Reset view',
@@ -46,7 +46,7 @@ const languages = {
   },
   ja: {
     home: 'ホーム', featured: 'おすすめ', products: '製品・SDK', base: '開発テンプレート', tools: '開発ツール',
-    language: '言語', theme: 'テーマ', menu: 'ナビゲーション', auto: 'システム設定に従う', light: 'ライト', dark: 'ダーク', glass: 'リキッドグラス',
+    language: '言語', theme: 'テーマ', menu: 'ナビゲーション', auto: 'システム設定に従う', light: 'ライト', dark: 'ダーク',
     intro: 'オープンソースプロジェクト集',
     lead: 'クロスプラットフォーム開発のひな形から単体アプリまで、日々の開発で磨いてきたオープンソースのプロジェクトやツール、技術メモをまとめました。',
     browse: 'プロジェクトを見る', rotate: 'ドラッグで回転 · クリックで探索', reset: '視点をリセット',
@@ -61,7 +61,7 @@ const languages = {
   },
   ko: {
     home: '홈', featured: '추천 프로젝트', products: '제품과 구성 요소', base: '기본 프로젝트', tools: '개발 도구',
-    language: '언어', theme: '테마', menu: '탐색 메뉴', auto: '시스템 설정 사용', light: '라이트', dark: '다크', glass: '리퀴드 글래스',
+    language: '언어', theme: '테마', menu: '탐색 메뉴', auto: '시스템 설정 사용', light: '라이트', dark: '다크',
     intro: '오픈 소스 프로젝트 모음',
     lead: '크로스 플랫폼 개발 템플릿부터 독립형 앱까지, 매일 개발하며 다듬어 온 오픈 소스 프로젝트와 도구, 기술 노트를 모았습니다.',
     browse: '프로젝트 보기', rotate: '드래그하여 회전 · 클릭하여 탐색', reset: '시점 초기화',
@@ -76,7 +76,7 @@ const languages = {
   },
   es: {
     home: 'Inicio', featured: 'Destacados', products: 'Productos y SDK', base: 'Plantillas', tools: 'Herramientas',
-    language: 'Idioma', theme: 'Tema', menu: 'Menú de navegación', auto: 'Usar ajustes del sistema', light: 'Claro', dark: 'Oscuro', glass: 'Vidrio líquido',
+    language: 'Idioma', theme: 'Tema', menu: 'Menú de navegación', auto: 'Usar ajustes del sistema', light: 'Claro', dark: 'Oscuro',
     intro: 'Proyectos de código abierto',
     lead: 'Desde plantillas multiplataforma hasta aplicaciones independientes, aquí reúno los proyectos de código abierto, las herramientas y las notas técnicas que mejoro en mi trabajo diario.',
     browse: 'Ver proyectos', rotate: 'Arrastra para girar · Pulsa para explorar', reset: 'Restablecer la vista',
@@ -91,7 +91,7 @@ const languages = {
   },
   de: {
     home: 'Start', featured: 'Auswahl', products: 'Produkte & SDKs', base: 'Vorlagen', tools: 'Werkzeuge',
-    language: 'Sprache', theme: 'Design', menu: 'Navigationsmenü', auto: 'Systemeinstellung', light: 'Hell', dark: 'Dunkel', glass: 'Liquid Glass',
+    language: 'Sprache', theme: 'Design', menu: 'Navigationsmenü', auto: 'Systemeinstellung', light: 'Hell', dark: 'Dunkel',
     intro: 'Open-Source-Projekte',
     lead: 'Von plattformübergreifenden Vorlagen bis zu eigenständigen Apps – hier sammle ich Open-Source-Projekte, Werkzeuge und technische Notizen aus meiner täglichen Arbeit.',
     browse: 'Projekte ansehen', rotate: 'Ziehen zum Drehen · Klick zum Erkunden', reset: 'Ansicht zurücksetzen',
@@ -106,7 +106,7 @@ const languages = {
   },
   fr: {
     home: 'Accueil', featured: 'Sélection', products: 'Produits et SDK', base: 'Modèles', tools: 'Outils',
-    language: 'Langue', theme: 'Thème', menu: 'Menu de navigation', auto: 'Suivre le système', light: 'Clair', dark: 'Sombre', glass: 'Verre liquide',
+    language: 'Langue', theme: 'Thème', menu: 'Menu de navigation', auto: 'Suivre le système', light: 'Clair', dark: 'Sombre',
     intro: 'Projets open source',
     lead: 'Des modèles multiplateformes aux applications autonomes, je partage ici les projets open source, les outils et les notes techniques que je peaufine au quotidien.',
     browse: 'Voir les projets', rotate: 'Glisser pour tourner · Cliquer pour explorer', reset: 'Réinitialiser la vue',
@@ -121,7 +121,7 @@ const languages = {
   },
   ru: {
     home: 'Главная', featured: 'Избранное', products: 'Продукты и SDK', base: 'Шаблоны', tools: 'Инструменты',
-    language: 'Язык', theme: 'Тема', menu: 'Меню навигации', auto: 'Как в системе', light: 'Светлая', dark: 'Тёмная', glass: 'Жидкое стекло',
+    language: 'Язык', theme: 'Тема', menu: 'Меню навигации', auto: 'Как в системе', light: 'Светлая', dark: 'Тёмная',
     intro: 'Проекты с открытым кодом',
     lead: 'От кроссплатформенных шаблонов до самостоятельных приложений — здесь я собираю проекты с открытым кодом, инструменты и технические заметки, над которыми работаю каждый день.',
     browse: 'К проектам', rotate: 'Тяните для вращения · Нажмите для просмотра', reset: 'Сбросить ракурс',
@@ -136,7 +136,7 @@ const languages = {
   },
   bo: {
     home: 'གཙོ་ངོས།', featured: 'ལེགས་འདེམས།', products: 'ཐོན་རྫས་དང་ལྷུ་ལག', base: 'གཞི་རྩའི་རྣམ་གྲངས།', tools: 'གསར་སྤེལ་ལག་ཆ།',
-    language: 'སྐད་ཡིག', theme: 'བརྗོད་བྱ།', menu: 'ཕྱོགས་སྟོན་འདེམས་ཐོ།', auto: 'མ་ལག་ལ་བསྟུན།', light: 'ཉིན་མོ།', dark: 'མཚན་མོ།', glass: 'གཤེར་གཟུགས་ཤེལ།',
+    language: 'སྐད་ཡིག', theme: 'བརྗོད་བྱ།', menu: 'ཕྱོགས་སྟོན་འདེམས་ཐོ།', auto: 'མ་ལག་ལ་བསྟུན།', light: 'ཉིན་མོ།', dark: 'མཚན་མོ།',
     intro: 'ཁུངས་འབྱེད་རྣམ་གྲངས་ཕྱོགས་བསྡུས།',
     lead: 'སྟེགས་བུ་མང་པོར་སྤྱོད་ཐུབ་པའི་རྣམ་གྲངས་ནས་རང་ཚུགས་ཀྱི་ཐོན་རྫས་བར། ངས་རྒྱུན་གཏན་གྱི་ལས་ཀའི་ཁྲོད་ལེགས་བཅོས་བྱས་པའི་ཁུངས་འབྱེད་རྣམ་གྲངས་དང་ལག་ཆ། ལག་རྩལ་ཟིན་བྲིས་བཅས་འདིར་བསྡུས་ཡོད།',
     browse: 'རྣམ་གྲངས་ལ་ལྟ།', rotate: 'འདྲུད་ནས་སྐོར། མནན་ནས་ལྟ།', reset: 'ལྟ་ཕྱོགས་སླར་གསོ།',

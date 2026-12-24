@@ -144,7 +144,7 @@ const catalog = [
     },
     "repo": "https://github.com/JobsKits/JobsIM",
     "site": "https://jobskits.github.io/JobsIM/",
-    "local": "JobsProds/JobsIM/官网/index.html"
+    "local": "JobsProds/JobsIM@1/官网/index.html"
   },
   {
     "id": "imkits",

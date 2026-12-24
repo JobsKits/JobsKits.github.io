@@ -7,14 +7,16 @@
     zh:'🇨🇳 简体中文', tw:'🇨🇳 繁體中文', bo:'🇨🇳 བོད་ཡིག', en:'🇺🇸 English',
     ja:'🇯🇵 日本語', fr:'🇫🇷 Français', es:'🇪🇸 Español', de:'🇩🇪 Deutsch', ru:'🇷🇺 Русский', ko:'🇰🇷 한국어'
   }
+  const themes = ['auto','light','dark']
   function saved(key, choices) {
     try {
       const value = localStorage.getItem('JobsKits.'+key)
       if (choices.includes(value)) return value
+      if (key==='theme' && value!==null) localStorage.setItem('JobsKits.theme','auto')
     } catch {}
     return 'auto'
   }
-  const prefs = {language:saved('language',Object.keys(names)),theme:saved('theme',['dark','glass','light'])}
+  const prefs = {language:saved('language',Object.keys(names)),theme:saved('theme',themes)}
   function systemLanguage() {
     for (const value of navigator.languages) {
       const code = /^zh-(Hant|TW|HK|MO)/i.test(value) ? 'tw' : value.split('-')[0]
@@ -309,8 +311,8 @@
   function theme() {
     const value=prefs.theme
     root.dataset.theme=value
-    root.toggleAttribute('data-light', value==='light' || value!=='dark' && !media.matches)
-    menu('theme',{auto:words.auto,light:words.light,dark:words.dark,glass:words.glass})
+    root.toggleAttribute('data-light', value==='light' || value==='auto' && !media.matches)
+    menu('theme',Object.fromEntries(themes.map(mode=>[mode,words[mode]])))
   }
   function translate() {
     lang=prefs.language==='auto' ? systemLanguage() : prefs.language
